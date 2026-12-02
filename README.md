@@ -1,3 +1,6 @@
+> **Archived.** This repo is no longer maintained.
+> For subscription types, see [dapr-pub-sub-deep-dive](https://github.com/diagrid-labs/dapr-pub-sub-deep-dive).
+
 # Dapr Subscriptions Example
 
 ## Overview
